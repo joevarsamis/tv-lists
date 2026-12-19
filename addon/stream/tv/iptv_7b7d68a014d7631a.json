@@ -1,0 +1,1 @@
+{"streams": [{"url": "https://live.aloreisdigilab.com/master.m3u8", "name": "Live", "title": "Don de Dieu TV (1080p)", "behaviorHints": {"notWebReady": true}}, {"url": "https://live.aloreisdigilab.com/master.m3u8", "name": "Live (phone)", "title": "Don de Dieu TV (1080p)", "behaviorHints": {"notWebReady": false}}]}

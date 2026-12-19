@@ -1,0 +1,1 @@
+{"streams": [{"url": "https://live2.tensila.com/kusg-v-1.choice/hls/master.m3u8", "name": "Live", "title": "ThePOINT (1080p)", "behaviorHints": {"notWebReady": true}}, {"url": "https://live2.tensila.com/kusg-v-1.choice/hls/master.m3u8", "name": "Live (phone)", "title": "ThePOINT (1080p)", "behaviorHints": {"notWebReady": false}}]}

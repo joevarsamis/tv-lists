@@ -1,0 +1,1 @@
+{"streams": [{"url": "https://video.pppfan.com/hls/master.m3u8", "name": "Live", "title": "PPP TV (1080p)", "behaviorHints": {"notWebReady": true}}, {"url": "https://video.pppfan.com/hls/master.m3u8", "name": "Live (phone)", "title": "PPP TV (1080p)", "behaviorHints": {"notWebReady": false}}]}

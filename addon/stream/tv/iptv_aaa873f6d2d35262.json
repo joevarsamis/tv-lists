@@ -1,0 +1,1 @@
+{"streams": [{"url": "https://kamemetv.co.ke/hls/ktv.m3u8", "name": "Live", "title": "Kameme TV (1080p)", "behaviorHints": {"notWebReady": true}}, {"url": "https://kamemetv.co.ke/hls/ktv.m3u8", "name": "Live (phone)", "title": "Kameme TV (1080p)", "behaviorHints": {"notWebReady": false}}]}

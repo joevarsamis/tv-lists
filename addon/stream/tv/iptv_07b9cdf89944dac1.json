@@ -1,0 +1,1 @@
+{"streams": [{"url": "https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8", "name": "Live", "title": "Cape Town TV (576p)", "behaviorHints": {"notWebReady": true}}, {"url": "https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8", "name": "Live (phone)", "title": "Cape Town TV (576p)", "behaviorHints": {"notWebReady": false}}]}

@@ -1,0 +1,1 @@
+{"streams": [{"url": "http://41.180.140.146:4200/bysid/2117", "name": "Live", "title": "RTEjr [Not 24/7]", "behaviorHints": {"notWebReady": true, "proxyHeaders": {"request": {"User-Agent": "Win64", "Referer": "https://www.rte.ie/"}}}}]}
